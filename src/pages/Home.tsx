@@ -175,7 +175,7 @@ const Home = () => {
 
        <section id="blog" className="py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8">
+          <h2 className="hidden text-2xl md:text-3xl lg:text-4xl font-bold mb-8">
             Blog Terbaru
           </h2>
 
