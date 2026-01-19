@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 5,
+        "gambar": "/maul.jpeg"
+    },
+    {
+        "id": 2,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 5,
+        "gambar": "/maul.jpeg"
+    },
+    {
+        "id": 3,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 4.5,
+        "gambar": "/maul.jpeg"
+    },
+    {
+        "id": 4,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 5,
+        "gambar": "/maul.jpeg"
+    },
+    {
+        "id": 5,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 5,
+        "gambar": "/maul.jpeg"
+    },
+    {
+        "id": 6,
+        "nama": "Maulana Riqza",
+        "service": "Sewa Mobil Harian",
+        "coment": "Mobilnya bersih dan terawat, proses booking sangat cepat. Sopir datang tepat waktu dan ramah.",
+        "rating": 4.5,
+        "gambar": "/maul.jpeg"
+    }
+]

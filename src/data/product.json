@@ -1,0 +1,146 @@
+[
+    {
+        "id" : 1,
+        "nama": "Pajero Sport Dakar",
+        "keterangan": "SUV",
+        "type": "Manual",
+        "kapasitas": "7 Orang",
+        "harga": 650000,
+        "gambar": "/PAJERO.png"
+    },
+    {
+        "id" : 2,
+        "nama": "Cheery J6",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 1750000,
+        "gambar": "/Cherry.webp"
+    },
+    {
+        "id" : 3,
+        "nama": "Innova Zenix",
+        "keterangan": "SUV",
+        "type": "Manual",
+        "kapasitas": "8 Orang",
+        "harga": 600000,
+        "gambar": "/InnovaZenix.png"
+    },
+    {
+        "id" : 4,
+        "nama": "Innova Zenix G Hybrid",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 700000,
+        "gambar": "/mercedes.png"
+    },
+    {
+        "id" : 5,
+        "nama": "Innova Zenix Q Hybrid",
+        "keterangan": "SUV",
+        "type": "Manual",
+        "kapasitas": "8 Orang",
+        "harga": 850000,
+        "gambar": "/zenix-g.png"
+    },
+    {
+        "id" : 6,
+        "nama": "Innova Zenix V",
+        "keterangan": "SUV",
+        "type": "Manual",
+        "kapasitas": "8 Orang",
+        "harga": 650000,
+        "gambar": "/zenix-v.png"
+    },
+    {
+        "id" : 7,
+        "nama": "Wuling Air EV",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "4 Orang",
+        "harga": 475000,
+        "gambar": "/air.png"
+    },
+    {
+        "id" : 9,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 10,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 11,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 12,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 13,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 14,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 15,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 16,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    },
+    {
+        "id" : 17,
+        "nama": "Suzuki Jimny",
+        "keterangan": "SUV",
+        "type": "Matic",
+        "kapasitas": "8 Orang",
+        "harga": 900000,
+        "gambar": "/Jimny.png"
+    }
+]
